@@ -89,7 +89,7 @@ footer {
   color: white;
   text-align: center;
   padding: 20px;
-  padding-bottom: 90px;
+  padding-bottom: 120px;
 }
 
 footer a {
@@ -220,7 +220,7 @@ html {
 
 .whatsapp-float {
   position: fixed;
-  bottom: 20px;
+  bottom: 70px;
   right: 20px;
   background: #25d366;
   color: white;
